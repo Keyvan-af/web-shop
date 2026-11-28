@@ -14,7 +14,7 @@ class Product:
         return sum(prices)
 
     def apply_discount(price, percent):
-        percent = min(percent, 100)  # Ensure percent is not greater than 100
+        percent = max(min(percent, 100), 0)  # Ensure percent is not greater than 100
         return price * (100 - percent) / 100 
 
     def add_tax(price, rate=0.15):
