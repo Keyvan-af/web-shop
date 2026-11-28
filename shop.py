@@ -26,7 +26,7 @@ def add_tax(price, rate=0.25):
     return price * (1 + rate)
 
 def apply_coupon(price):
-    return price - 5 
+    return max(price - 5, 0) 
 p1 = Product(sku="2", name="apple", price="3000")
 print(p1.price)
 
