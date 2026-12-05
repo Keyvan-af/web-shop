@@ -45,3 +45,6 @@ def list_names(products):
 
 def count_products(products):
     return len(products)
+
+def out_of_stock(stock):
+    return [sku for sku, qty in stock.items() if qty == 0]
