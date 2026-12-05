@@ -18,3 +18,7 @@ print(total(p.price for p in products))   # 3500 (works with generators too)
 
 def test_find_case_insensitive():
     assert [p.sku for p in find_by_name(products, "KEY")] == ["B2"]
+    
+from shop import low_stock
+
+assert low_stock({"P001": 3, "P002": 9}) == ["P001"]
